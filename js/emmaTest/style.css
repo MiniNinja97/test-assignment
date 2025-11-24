@@ -1,0 +1,17 @@
+.bubbi-social-message {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  font-family: system-ui, sans-serif;
+  font-size: 14px;
+  max-width: 260px;
+  z-index: 999999;
+}
+
+.bubbi-social-message-text {
+  color: #333;
+}
