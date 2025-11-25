@@ -1,22 +1,46 @@
 
 
+/* .product-about__left-wrapper {
+  position: relative;
+}
+rz-gallery-main-content-image {
+  position: relative;
+} */
 
 .bubbi-customer-message {
-  position: absolute;        
-  top: 16px;
-  right: 16px;
-  padding: 10px 14px;
-  border-radius: 8px;
-  background: #ffffff;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  position: absolute;
+
+  bottom: 1rem;
+  left: 1rem;
+
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  background: #ec7cf0;
+  box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.15);
   font-family: system-ui, sans-serif;
-  font-size: 14px;
-  max-width: 260px;
-  z-index: 999999;
+  font-size: 0.875rem;
+  max-width: 20rem;
+  z-index: 99999;
 }
+
 
 
 .bubbi-customer-message-text {
   color: #333;
   line-height: 1.4;
+}
+
+.bubbi-fade-in {
+  animation: bubbiFadeIn 0.6s ease forwards;
+}
+
+@keyframes bubbiFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(0.2rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }

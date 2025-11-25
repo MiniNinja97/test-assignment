@@ -19,6 +19,7 @@
     "babel-loader": "^8.2.2",
     "css-loader": "^6.7.1",
     "html-loader": "^4.2.0",
+    "netlify-cli": "^23.11.1",
     "node-sass": "^9.0.0",
     "rimraf": "^5.0.10",
     "sass-loader": "^16.0.4",

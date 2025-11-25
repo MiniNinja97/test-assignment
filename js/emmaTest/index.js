@@ -30,6 +30,7 @@ function createCustomerMessage() {
 
 function findPlacementElement() {
   const candidates = [
+    "rz-gallery-main-content-image",
     ".product-about__left-wrapper" 
   ];
 
@@ -67,9 +68,13 @@ export function initSocialWidget() {
 
    
     setInterval(() => {
-      if (!textElement) return;
-      textElement.textContent = getRandomMessage();
-    }, 10000);
+  if (!textEl) return;
+
+  textEl.classList.remove("bubbi-fade-in");
+  textEl.textContent = getRandomMessage();
+  void textEl.offsetWidth;
+  textEl.classList.add("bubbi-fade-in");
+}, 3000);
   }
 
   
