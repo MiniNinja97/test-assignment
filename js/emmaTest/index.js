@@ -1,4 +1,3 @@
-
 import "./style.css";
 
 const messages = [
@@ -24,13 +23,12 @@ function createCustomerMessage() {
   return container;
 }
 
-
 let widgetEl = null;
 
 function findPlacementElement() {
   const candidates = [
-    ".product-about__left-wrapper",   
-    "rz-gallery-main-content-image",  
+    ".product-about__left-wrapper",
+    "rz-gallery-main-content-image",
   ];
 
   for (const selector of candidates) {
@@ -41,17 +39,14 @@ function findPlacementElement() {
   return null;
 }
 
-
 function mountWidget() {
   const placement = findPlacementElement();
   if (!placement) return false;
 
-  
   if (!widgetEl) {
     widgetEl = createCustomerMessage();
   }
 
-  
   if (!placement.contains(widgetEl)) {
     placement.appendChild(widgetEl);
   }
@@ -66,10 +61,8 @@ export function initSocialWidget() {
   function start() {
     let textEl = null;
 
-    
     mountWidget();
 
-    
     function ensureTextEl() {
       if (widgetEl && !textEl) {
         textEl = widgetEl.querySelector(".bubbi-customer-message-text");
@@ -81,7 +74,6 @@ export function initSocialWidget() {
 
     ensureTextEl();
 
-   
     const maxAttemptsWithoutPlacement = 60;
     let attemptsWithoutPlacement = 0;
 
@@ -93,22 +85,21 @@ export function initSocialWidget() {
         attemptsWithoutPlacement++;
         if (attemptsWithoutPlacement >= maxAttemptsWithoutPlacement) {
           clearInterval(mountInterval);
-          console.log(
-            "[Bubbi] Hittade inget placements-element efter flera försök."
-          );
+          // console.log(
+          //   "Hittade inget placements-element efter flera försök."
+          // );
         }
       } else {
         attemptsWithoutPlacement = 0;
       }
-    }, 1000); 
+    }, 1000);
 
-    
     setInterval(() => {
       if (!textEl) return;
 
       textEl.classList.remove("bubbi-fade-in");
       textEl.textContent = getRandomMessage();
-      void textEl.offsetWidth; 
+      void textEl.offsetWidth;
       textEl.classList.add("bubbi-fade-in");
     }, 3000);
   }
@@ -119,8 +110,3 @@ export function initSocialWidget() {
     start();
   }
 }
-
-
-
- 
-
