@@ -30,7 +30,7 @@ function createCustomerMessage() {
 
 function findPlacementElement() {
   const candidates = [
-    "rz-gallery-main-content-image",
+    // "rz-gallery-main-content-image",
     ".product-about__left-wrapper" 
   ];
 
